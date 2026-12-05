@@ -48,7 +48,7 @@ ielts-writing-assistant/
 1. **Clone the repository:**
 
    ```
-   git clone
+   git clone https://github.com/ReemAfana/ielts-writing-task2-assistant.git
    cd ielts-writing-assistant
 
    ```
@@ -77,7 +77,7 @@ ielts-writing-assistant/
    ```
    GROQ_API_KEY=your_groq_api_key_here
    APP_API_KEY=your_internal_api_key_here
-   MODEL_NAME=openai/gpt-oss-120b
+   MODEL_NAME=qwen/qwen3.8-27b
    MAX_TOKENS=2000
 
    ```
